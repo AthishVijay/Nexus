@@ -1,0 +1,39 @@
+name: Bug report
+description: Something isn't working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. **Please do not attach your database, emails, tokens or API keys.**
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Inbox
+        2. Select an email and press Add to calendar
+        3. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Log output
+      description: Relevant lines from `~/.local/state/nexus/nexus.log` (remove anything personal).
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: NEXUS version
+      description: Output of `./launch.sh --version`
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: e.g. Arch Linux, Hyprland (Wayland), Python 3.13

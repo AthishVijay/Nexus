@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=NEXUS
+GenericName=Personal Command Center
+Comment=Your world, in one place: Gmail, Google Calendar, tasks and a daily briefing
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Office;Calendar;Email;
+Keywords=email;calendar;tasks;briefing;productivity;nexus;
+StartupWMClass=nexus
+StartupNotify=true
+Actions=StartHidden;
+
+[Desktop Action StartHidden]
+Name=Start in tray
+Exec=@EXEC@ --hidden

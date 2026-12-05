@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexus-command-center"
+version = "1.0.0"
+description = "NEXUS — a personal command center for Linux. Your world, in one place."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Athish Vijay" }]
+requires-python = ">=3.10"
+keywords = ["productivity", "gmail", "google-calendar", "tasks", "mcp", "claude", "pyside6", "desktop-app"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Communications :: Email",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = ["PySide6-Essentials>=6.8,<7", "keyring>=25", "requests>=2.31"]
+
+[project.urls]
+Homepage = "https://github.com/AthishVijay/Nexus"
+Issues = "https://github.com/AthishVijay/Nexus/issues"
+Changelog = "https://github.com/AthishVijay/Nexus/blob/main/CHANGELOG.md"
+
+[project.gui-scripts]
+nexus = "nexus.app:main"
+
+[tool.setuptools.packages.find]
+include = ["nexus*"]
+
+[tool.setuptools.package-data]
+nexus = ["assets/icons/*.svg"]
